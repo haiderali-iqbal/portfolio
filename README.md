@@ -24,6 +24,15 @@ This project aimed to enhance our understanding of the performance difference be
 
 ---
 
+## Companion Repository
+### haidR: R Tutorial Companion & Helper Suite
+* **Context:** Adapted from my biomedical dissertation and project work for undergraduate biological science students.
+* **Repository:** [https://github.com/haiderali-iqbal/haidR](https://github.com/haiderali-iqbal/haidR)
+* **Scope:** Data cleaning, NHANES lipid panel exploration, Principal Component Analysis (PCA), and defensive helper functions (`calc_se` and `shapiro_safe`) with guards for missing values and edge cases.
+* **Structure:** Manual-only workflow (no `roxygen2`), four vignettes, manually audited dependencies, and versioned GitHub releases. Large raw and merged datasets stay local rather than in the repository, with source notes in `data/README.md`.
+
+---
+
 ## Repository Structure
 ```text
 portfolio/
